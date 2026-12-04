@@ -1,0 +1,10 @@
+release/dbhelper.o
+release/loginwidget.o
+release/main.o
+release/mainwidget.o
+release/patienteditdialog.o
+release/patientmanage.o
+release/moc_loginwidget.o
+release/moc_mainwidget.o
+release/moc_patienteditdialog.o
+release/moc_patientmanage.o

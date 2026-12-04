@@ -1,0 +1,10 @@
+debug/dbhelper.o
+debug/loginwidget.o
+debug/main.o
+debug/mainwidget.o
+debug/patienteditdialog.o
+debug/patientmanage.o
+debug/moc_loginwidget.o
+debug/moc_mainwidget.o
+debug/moc_patienteditdialog.o
+debug/moc_patientmanage.o
